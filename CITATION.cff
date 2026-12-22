@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: RewardRepair
+repository-code: https://github.com/ASSERT-KTH/RewardRepair
+authors:
+- family-names: Ye
+  given-names: He
+- family-names: Martinez
+  given-names: Matias
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: conference-paper
+  title: Neural Program Repair with Execution-based Backpropagation
+  authors:
+  - family-names: Ye
+    given-names: He
+  - family-names: Martinez
+    given-names: Matias
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2022
+  collection-title: 'ICSE ''22: Proceedings of the 44th International Conference on Software Engineering'
+  doi: 10.1145/3510003.3510222
+  url: https://arxiv.org/abs/2105.04123
+  identifiers:
+  - type: other
+    value: arXiv:2105.04123
